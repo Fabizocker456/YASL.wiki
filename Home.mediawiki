@@ -1,1 +1,4 @@
-= YASL wiki =
+== YASL wiki ==
+YASL is a (kinda) new programming language, based on NodeJS and YAML
+
+==== Introduction ====
