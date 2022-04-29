@@ -18,7 +18,6 @@
 - Returns: The result of the operation
 <details>
   <summary>Methods</summary>
-
         * `+`: adds the first two arguments
         * `-`: subtracts the second argument from the first
         * `*`: multiplies the first two arguments
