@@ -11,4 +11,9 @@ Before using YASL, please familiarize yourself with the YAML layout options and 
 
 ##### 2. Setup
 - Run `npm install`
-- You may skip this step if you have `chalk` and `js-yaml` installed globally
+  - You may skip this step if you have `chalk` and `js-yaml` installed globally
+
+##### 3. Usage
+- do `node path/to/main/folder path/to/yaml/file` to run a YAML file with YASL
+  - unless further specified, all paths are relative
+  - omitting `path/to/yaml/file` will result in a file named `main.yml` to get executed
