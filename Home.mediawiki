@@ -2,3 +2,4 @@
 YASL is a (kinda) new programming language, based on NodeJS and YAML
 
 ==== Introduction ====
+Before using YASL, please familiarize yourself with YAML.
