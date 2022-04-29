@@ -6,6 +6,7 @@ Before using YASL, please familiarize yourself with the YAML layout options and 
 ===== 1. Requirements =====
 * This repo (or at least the js files)
 
-* A working NodeJS (latest version, of possible)
+* A working NodeJS and NPM (both latest version, if possible)
 
 * A shell that allows running node
+===== 2. Setup =====
