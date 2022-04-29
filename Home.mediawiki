@@ -4,8 +4,8 @@ YASL is a (kinda) new programming language, based on NodeJS and YAML
 ==== Setup ====
 Before using YASL, please familiarize yourself with the YAML layout options and data types.
 ===== 1. Requirements =====
-• This repo (or at least the js files)
+* This repo (or at least the js files)
 
-• A working NodeJS (latest version, of possible)
+* A working NodeJS (latest version, of possible)
 
-• A shell that allows running node
+* A shell that allows running `node`
