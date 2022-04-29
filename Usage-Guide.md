@@ -12,3 +12,4 @@
 - A map is an executable if following criteria are met:
   - The key `action` has a string value matching a function in the api docs
   - If the function is not a control flow function (`if`, `while`, `for`), the key `args` has an array of arguments matching the format specified in the api docs
+  - If the function is a control flow function, the map must match the format specified in the api docs
