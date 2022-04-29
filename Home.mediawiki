@@ -8,4 +8,4 @@ Before using YASL, please familiarize yourself with the YAML layout options and 
 
 * A working NodeJS (latest version, of possible)
 
-* A shell that allows running `node`
+* A shell that allows running node
