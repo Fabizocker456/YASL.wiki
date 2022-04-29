@@ -16,7 +16,9 @@
 - Format: `{action: math, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
 - Usage: Performs a mathematical operation
 - Returns: The result of the operation
-<details><summary>- Methods</summary>
+<details>
+  <summary>Methods</summary>
+
         * `+`: adds the first two arguments
         * `-`: subtracts the second argument from the first
         * `*`: multiplies the first two arguments
