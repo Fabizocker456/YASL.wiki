@@ -16,8 +16,8 @@
 - Returns: The result of the operation
 - <details>
   <summary>Methods</summary>
-  - `+`: adds the first two arguments
-  - `-`: subtracts the second argument from the first
+- `+`: adds the first two arguments
+- `-`: subtracts the second argument from the first
   - `*`: multiplies the first two arguments
   - `/`: divides the first argument by the second
   - `%`: divides the first argument by the second and returns the remainder
