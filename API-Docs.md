@@ -22,5 +22,18 @@
   - `/`: divides the first argument by the second
   - `%`: divides the first argument by the second and returns the remainder
   - `**`: calculates (first argument)<sup>(second argument)</sub>
+  - `max`: returns the highest value in the argument list
+  - `min`: returns the lowest value in the argument list
+  - `1/`: calculates the inverse of the first argument (1/x)
+  - `0-`: negates the first argument (-x)
+  - `pi`: returns π
+  - `e`: returns the euler number (*e*)
+  - `sin`: returns the sine of the first argument (in degrees)
+  - `cos`: returns the cosine of the first argument (in degrees)
+  - `tan`: returns the tangent of the first argument (in degrees)
 </details>
+##### `logic`
+- Format: `{action: logic, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
+- Usage: Performs a logic or bitwise operation
+- Returns: The result of the operation
 #### Control Flow functions
