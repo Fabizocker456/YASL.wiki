@@ -13,3 +13,5 @@ Before using YASL, please familiarize yourself with the YAML layout options and 
 
 ##### 2. Setup
 - Run `npm install`
+
+- You may skip this step if you have `chalk` and `js-yaml` installed globally
