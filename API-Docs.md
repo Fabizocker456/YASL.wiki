@@ -1,19 +1,19 @@
 ## API Docs
 #### Base functions
 ##### `print`
-- Format: `{action: print, args: [<values(any type(s))>]}`
+- Format: `{action: print, args: [<arguments (any type(s))>]}`
 - Usage: Prints the arguments to the console in yellow
 - Returns: A String made by concatenating the argument list
 - Info: This is done by `console.log(chalk.yellow())`
 
 ##### `wait`
-- Format: `{action: wait, args: [<number(int or float)>]}`
+- Format: `{action: wait, args: [<argument (int or float)>]}`
 - Usage: Halts the execution of the program for the specified amount of seconds
 - Returns: The number passed to the function
 - Info: This is done using an inefficient method, and should therefore not be used too much
 
 ##### `math`
-- Format: `{action: math, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
+- Format: `{action: math, args: [<method (one of the strings listed below)>, <arguments (type depending on method)>]]}`
 - Usage: Performs a mathematical operation
 - Returns: The result of the operation
 <details>
@@ -40,5 +40,16 @@
 - Format: `{action: logic, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
 - Usage: Performs a logic or bitwise operation
 - Returns: The result of the operation
+<details>
+  <summary>Methods</summary>
+
+        * "==": checks for equality (not applicable to arrays)
+        * ">": checks if argument 1 is bigger than argument 2
+        * ">": checks if argument 1 is smaller than argument 2
+        * "!!": logically negates the first argument as if it were a boolean
+        * "||": logical or (true if argument 1 or argument 2 is)
+        * "&&": logical and (true if both argument 1 and argument 2 are)
+        * "&!": logical xor (true if either argument 1 and argument 2 is, but not when both are)
+</details>
 
 #### Control Flow functions
