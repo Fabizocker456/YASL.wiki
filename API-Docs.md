@@ -1,18 +1,18 @@
 ## API Docs
-#### Base functions
-##### `print`
+### Base functions
+#### `print`
 - Format: `{action: print, args: [<arguments (any type(s))>]}`
 - Usage: Prints the arguments to the console in yellow
 - Returns: A String made by concatenating the argument list
 - Info: This is done by `console.log(chalk.yellow())`
 
-##### `wait`
+#### `wait`
 - Format: `{action: wait, args: [<argument (int or float)>]}`
 - Usage: Halts the execution of the program for the specified amount of seconds
 - Returns: The number passed to the function
 - Info: This is done using an inefficient method, and should therefore not be used too much
 
-##### `math`
+#### `math`
 - Format: `{action: math, args: [<method (one of the strings listed below)>, <arguments (type depending on method)>]]}`
 - Usage: Performs a mathematical operation
 - Returns: The result of the operation
@@ -33,7 +33,7 @@
  * "cos": returns the cosine of the first argument (in degrees)
  * "tan": returns the tangent of the first argument (in degrees)
 
-##### `logic`
+#### `logic`
 - Format: `{action: logic, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
 - Usage: Performs a logic or bitwise operation
 - Returns: The result of the operation
@@ -46,5 +46,5 @@
  * "&&": logical and (true if both argument 1 and argument 2 are)
  * "&!": logical xor (true if either argument 1 and argument 2 is, but not when both are)
 
-#### Control Flow functions
+### Control Flow functions
 -- TODO --
