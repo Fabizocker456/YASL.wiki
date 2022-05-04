@@ -4,9 +4,9 @@
 #### Base Layout
 - The entire code file is a YAML list
 - Each element in the list is executed once during runtime (no jumps)
-- Attempting to execute a list will execute all elements once
+- Attempting to execute a list will execute all elements once and return a list of the end results
 - Attempting to execute objects of primitive types will return the object unchanged
-- Attempting to execute maps will cause random and unpredictable behavior, also including throwing errors, **unless** the m is a *executable map*
+- Attempting to execute maps will cause random and unpredictable behavior, also including throwing errors, **unless** the map is a *executable object*
 
 #### Executable Objects
 - A map is an executable if following criteria are met:
