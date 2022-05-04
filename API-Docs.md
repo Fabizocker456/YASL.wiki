@@ -38,15 +38,14 @@
 - Usage: Performs a logic or bitwise operation
 - Returns: The result of the operation
 <details>
-  <summary>Methods</summary>
-
-        * "==": checks for equality (not applicable to arrays)
-        * ">": checks if argument 1 is bigger than argument 2
-        * ">": checks if argument 1 is smaller than argument 2
-        * "!!": logically negates the first argument as if it were a boolean
-        * "||": logical or (true if argument 1 or argument 2 is)
-        * "&&": logical and (true if both argument 1 and argument 2 are)
-        * "&!": logical xor (true if either argument 1 and argument 2 is, but not when both are)
-</details>
+##### Methods
+ * "==": checks for equality (not applicable to arrays)
+ * ">": checks if argument 1 is bigger than argument 2
+ * ">": checks if argument 1 is smaller than argument 2
+ * "!!": logically negates the first argument as if it were a boolean
+ * "||": logical or (true if argument 1 or argument 2 is)
+ * "&&": logical and (true if both argument 1 and argument 2 are)
+ * "&!": logical xor (true if either argument 1 and argument 2 is, but not when both are)
 
 #### Control Flow functions
+-- TODO --
