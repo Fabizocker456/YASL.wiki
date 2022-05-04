@@ -1,5 +1,5 @@
 ## YASL Usage Guide
-**PLEASE FAMILIARIZE YOURSELF WITH YAML BEFORE EVEN ATTEMPTING TO WRITE PROGRAMS**
+This guide requires you to know yaml
 
 #### Base Layout
 - The entire code file is a YAML list
