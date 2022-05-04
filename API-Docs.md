@@ -16,9 +16,7 @@
 - Format: `{action: math, args: [<method (one of the strings listed below)>, <arguments (type depending on method)>]]}`
 - Usage: Performs a mathematical operation
 - Returns: The result of the operation
-<details>
-  <summary>Methods</summary>
-
+##### Methods
         * "+": adds the first two arguments
         * "-": subtracts the second argument from the first
         * "*": multiplies the first two arguments
@@ -34,7 +32,6 @@
         * "sin": returns the sine of the first argument (in degrees)
         * "cos": returns the cosine of the first argument (in degrees)
         * "tan": returns the tangent of the first argument (in degrees)
-</details>
 
 ##### `logic`
 - Format: `{action: logic, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
