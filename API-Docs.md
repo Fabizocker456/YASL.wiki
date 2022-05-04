@@ -76,4 +76,5 @@
 - Info: This function is to be used with care, as lots of files may be created
 
 ### Control Flow functions
--- TODO --
+#### `if`
+- Format: `{action: if, if: <condition(value or code block)>, do: <body (code block or list of code blocks)>}`
