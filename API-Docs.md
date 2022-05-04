@@ -72,6 +72,8 @@
 #### `write`
 - Format: `{action: write, args: [<name (string or array)>, <data (string(s))>]}`
 - Usage: Writes the data (concatenated) the file with the specified name (string, or the array concatenated to one)
+- Returns: The file name written to
+- Info: This function is to be used with care, as lots of files may be created
 
 ### Control Flow functions
 -- TODO --
