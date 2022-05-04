@@ -37,7 +37,6 @@
 - Format: `{action: logic, args: [<method (one of the strings listed below)>, <values (type depending on method)>]]}`
 - Usage: Performs a logic or bitwise operation
 - Returns: The result of the operation
-<details>
 ##### Methods
  * "==": checks for equality (not applicable to arrays)
  * ">": checks if argument 1 is bigger than argument 2
