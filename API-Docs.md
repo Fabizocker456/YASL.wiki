@@ -13,7 +13,7 @@
 - Info: This is done using an inefficient method, and should therefore not be used too much
 
 #### `math`
-- Format: `{action: math, args: [<method (one of the strings listed below)>, <arguments (type depending on method)>]]}`
+- Format: `{action: math, args: [<method (one of the strings listed below)>, <arguments (type(s) depending on method)>]]}`
 - Usage: Performs a mathematical operation
 - Returns: The result of the operation
 ##### Methods
@@ -29,12 +29,12 @@
  * `0-`: negates the first argument (-x)
  * `pi`: returns π
  * `e`: returns the euler number (*e*)
- * `sin|: returns the sine of the first argument (in degrees)
+ * `sin`: returns the sine of the first argument (in degrees)
  * `cos`: returns the cosine of the first argument (in degrees)
  * `tan`: returns the tangent of the first argument (in degrees)
 
 #### `logic`
-- Format: `{action: logic, args: [<method (one of the strings listed below)>, <arguments (type depending on method)>]]}`
+- Format: `{action: logic, args: [<method (one of the strings listed below)>, <arguments (type(s) depending on method)>]]}`
 - Usage: Performs a logic or bitwise operation
 - Returns: The result of the operation
 ##### Methods
@@ -50,6 +50,28 @@
  * `&`: binary and (logical and on the binary representation of argument 1 and 2)
  * `^`: binary xor (logical xor on the binary representation of argument 1 and 2)
  * `?:`: ternary operator (argument 2 if argument 1 is true, argument 3 otherwise)
+
+#### `set`
+- Format: `{action: set, args: [<name (usually string)>, <value (any)>]}`
+- Usage: Stores the value as a variable, to be retrieved later
+- Returns: The value the variable was set to
+- Info: All variables are always global, it is discouraged to use arrays as names
+
+#### `get`
+- Format: `{action: get, args: [<name> (usually string)]}`
+- Usage: Retrieves the value stored with `set` under the specified name
+- Returns: The value of the variable if it was set, `null` otherwise
+- Info: The variable is not changed in the process
+
+#### `read`
+- Format: `{action: read, args: [<name> (string(s))]}`
+- Usage: Reads the file with the specified name and returns the output as a string
+- Returns: The file contents
+- Info: All arguments are concatenated to a string, to simplify dynamic file names
+
+#### `write`
+- Format: `{action: write, args: [<name (string or array)>, <data (string(s))>]}`
+- Usage: Writes the data (concatenated) the file with the specified name (string, or the array concatenated to one)
 
 ### Control Flow functions
 -- TODO --
